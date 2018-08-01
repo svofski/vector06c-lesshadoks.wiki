@@ -100,6 +100,6 @@ Simple interface to update ESP12F firmware (implemented)
 A file manager that allows upload, deletion and selection of .rbf, .edd and .fdd files.
 NB: not advisable to peruse this feature too much because of flash wear
 
-** WiFi setup page**: /wifi
+**WiFi setup page**: /wifi
 
 Wifi scan/password/station mode.
