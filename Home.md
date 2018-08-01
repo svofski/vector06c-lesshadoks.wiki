@@ -66,7 +66,7 @@ Priority levels (highest to lowest)
 SDRAM access time for SoC estimated between 6.6..14 us, 140kB/s worst case scenario. Probably can be improved by using short bursts, allocating more time slots.
 
 User interface
---------------
+==============
 **Floppy jockey** /
 
 This is the main page:
