@@ -79,17 +79,17 @@ User interface
 
 This is the main page:
 
-  * 2 (4?) floppy-shaped drop zones for drag-n-dropping .fdd images. 
-  * A click on each floppy opens select file dialog.
-  * A download icon on each initiates .fdd image download to computer.
-  * A deep browse button which allows navigation to kartoteka.
-
-EDD icon. .edd image can be uploaded or downloaded.
-
-Links:
-  * WiFi setup page
-  * FPGA configuration page
-  * Firmware update page
+  * Disks 
+    * 2 (4?) floppy-shaped drop zones for drag-n-dropping .fdd images. 
+    * A click on each floppy opens select file dialog.
+    * A download icon on each initiates .fdd image download to computer.
+    * A deep browse button which allows navigation to kartoteka.
+  * EDD icon. .edd image can be uploaded or downloaded.
+  * HDD manager: TBD
+  * Links
+    * WiFi setup page
+    * FPGA configuration and persistent images
+    * Firmware update page
 
 **Firmware update**: /flash
 
