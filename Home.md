@@ -37,9 +37,17 @@ Floppy data can be sourced from two locations:
 1. SD Card from a selectable .fdd image
 2. SDRAM, can hold ~9 images next to 256K .edd at 0
 
-SD Card floppy interaction is identical to that of vector06cc. Selected image is loaded/offloaded using DMA module in 1024-byte long chunks. 
+SD Card floppy interaction is identical to that of vector06cc:
+ * Select image
+ * Requests from wd1793.v are served by SoC
+ * Data exchange via ``bufmem``
+ * Data transfer between bufmem and SD via ``dma_rw``
 
-SDRAM is mapped onto the SoC address space as 256 32K pages at address $5000 ($5000-$7fff). Instead of making a DMA request for SD card, the data can be copied directly from SDRAM.
+SDRAM is mapped onto the SoC address space as 256 32K pages at address $5000 ($5000-$7fff). 
+ * disk # is mapped to SDRAM pages (e.g. disk 0 starts at page 8)
+ * Requests from wd1793 are served by SoC
+ * Data exchange via ``bufmem``
+ * Data transfer between bufmem and SDRAM using CPU (1st milestone), dma_sdram (2nd milestone)
 
 Direct SDRAM Upload 
 ====================
